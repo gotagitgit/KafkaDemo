@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KafkaDemo.AppHost/KafkaDemo.AppHost.csproj" />
+    <Project Path="src/KafkaDemo.ServiceDefaults/KafkaDemo.ServiceDefaults.csproj" />
+    <Project Path="src/KafkaDemo.Producer/KafkaDemo.Producer.csproj" />
+    <Project Path="src/KafkaDemo.ConsumerGroupA/KafkaDemo.ConsumerGroupA.csproj" />
+    <Project Path="src/KafkaDemo.ConsumerGroupB/KafkaDemo.ConsumerGroupB.csproj" />
+  </Folder>
+</Solution>
